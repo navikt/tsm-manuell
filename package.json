@@ -41,7 +41,7 @@
         "next": "16.4.6",
         "oxfmt": "^0.79.0",
         "oxlint": "^1.94.0",
-        "oxlint-tsgolint": "^7.0.2007",
+        "oxlint-tsgolint": "^7.0.2009",
         "pino-pretty": "^13.2.0",
         "postcss": "^8.5.33",
         "tailwindcss": "4.3.5",
